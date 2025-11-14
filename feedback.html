@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Feedback Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            padding: 30px;
+        }
+
+        .container {
+            width: 450px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px 0 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>My feedback form</h1>
+
+    <form>
+
+        <!-- NAME -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <!-- EMAIL -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <!-- PASSWORD -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password">
+
+        <!-- CHECKBOX EMOTIONS -->
+        <label>Please check all the emotions that apply to you:</label><br>
+        <input type="checkbox" id="angry"> Angry <br>
+        <input type="checkbox" id="sad"> Sad <br>
+        <input type="checkbox" id="happy"> Happy <br>
+        <input type="checkbox" id="ambivalent"> Ambivalent <br><br>
+
+        <!-- SATISFACTION RADIO -->
+        <label>How satisfied were you with our service?</label><br>
+        <input type="radio" name="satisfaction"> Very satisfied<br>
+        <input type="radio" name="satisfaction"> Satisfied<br>
+        <input type="radio" name="satisfaction"> Didn't care<br>
+        <input type="radio" name="satisfaction"> Dissatisfied<br>
+        <input type="radio" name="satisfaction"> Very dissatisfied<br><br>
+
+        <!-- COMMENTS -->
+        <label for="comments">Further comments:</label>
+        <textarea id="comments" placeholder="Write something..."></textarea>
+
+        <!-- PROFILE PHOTO -->
+        <label for="bioPhoto">Bio photo:</label>
+        <input type="file" id="bioPhoto">
+
+        <!-- LOCATION -->
+        <label for="location">Location visited:</label>
+        <select id="location">
+            <option>Select location</option>
+            <option>Bandung</option>
+            <option>Jakarta</option>
+            <option>Surabaya</option>
+            <option>Yogyakarta</option>
+        </select>
+
+        <!-- SUBMIT BUTTON -->
+        <button type="submit" class="submit-btn">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
